@@ -186,7 +186,7 @@ Supports heating, filter, UVC, bubble and jet control with full automation via t
 
 MIT License
 
-Copyright (c) 2026 Arthur Rupp <arteck@outlook.com>,
+Copyright (c) 2026-2027 Arthur Rupp <arteck@outlook.com>,
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
